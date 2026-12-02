@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg
+    ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Template-2</title>
+    <style>
+        body {
+            font-family: sans-serif;
+        }
+        .navigation {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: black;
+            color: white;
+
+        }
+
+        .user_info img {
+            width: 70px;
+            height: 70px;
+        }
+
+        .user_info {
+            display: flex;
+            align-items: center;
+        }
+
+        .nav_links a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .nav_links {
+            width: 50%;
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        .title {
+            line-height: 10px;
+        }
+
+        .about-container {
+            background-color: rgba(0, 0, 0, 0.812);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 3% 5%;
+        }
+
+        .about h1 {
+            font-size: 3.5rem;
+            margin: 0%;
+        }
+
+        .btn-group button {
+            border: 1px solid white;
+            padding: 10px;
+            border-radius: 5px;
+            background-color: inherit;
+        }
+
+        .btn-group button a {
+            color: white;
+            text-decoration: none;
+        }
+        .btn-group button:hover{
+        background-color: green;
+        border: none;
+       }
+        span {
+            color: green;
+        }
+         .Projects-container{
+            background-color: rgba(0, 0, 0, 0.773);
+            color: white;
+            padding: 3% 5%;
+        }
+        .Projects-container h1 , .Educational-container h1,.Skills-container,.Skills-container h1 {
+            margin: 0px;
+            text-align: center;
+        }
+        .Project-parent,.Skills-container-parent{
+            display: flex;
+           justify-content: space-evenly;
+            margin-top: 20px;
+            gap: 20px;
+        }
+        .card,.skill{
+            padding: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.305);
+
+        }
+         .card img{
+            width: 250px;
+            height:250px;
+        }
+        .card p{
+            color:gray;
+        }
+         .card button{
+            border: 1px solid gray;
+            padding: 10px;
+            border-radius: 5px;
+            background-color: inherit;
+        }
+         .card a{
+            color: green;
+            text-decoration: none;
+        }
+        .Educational-container{
+            background-color: rgba(0, 0, 0, 0.944);
+            padding: 3% 5%;
+            color: white;
+        }
+        .Educational-container table,.Educational-container tr, .Educational-container td,.Educational-container th{
+            padding: 15px;
+        }
+        .Educational-container table{
+            width: 100%;
+            margin-top:3%;
+
+        }
+        .Educational-container th{
+            background-color:green;
+        }
+        .Achievements-Contact-container{
+            display: flex;
+            justify-content: space-evenly;
+            background-color: black;
+            color: gray;
+            padding: 3% 5%;
+            line-height: 1.8;
+        }
+        .Achievements-Contact-container i{
+            font-size: 25px;
+        }
+        .Achievements-containers,.Contact-container{
+            width: 40%;
+        }
+        .Achievements-Contact-container h1{
+            margin: 0px;
+            color: white;
+        }
+        .Achievements-containers ul{
+            margin: 0px;
+            padding: 0px;
+            list-style-type: none;
+        }
+        .Achievements-Contact-container i,.Skills-container-parent i{
+            color: green;
+        }
+        .Achievements-containers{
+            border-width: thin;
+            border-right-style: solid;
+        }
+        .Contact-container a{
+            color: gray;
+            text-decoration: none;
+        }
+         .Skills-container{
+            background-color: black;
+            color: white;
+            padding: 20px;
+        }
+        .Skills-container-parent  {
+            display: flex;
+           margin-right: 3px;
+            gap: 15px;
+            
+        }
+        .skill p{
+            justify-content: center;
+            color: gray;
+
+        }
+        .skill i{
+            font-size: 50px;
+        }
+        .skill{
+            background-color: rgba(128, 128, 128, 0.407);
+        }
+
+
+
+
+
+
+
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+    </style>
+</head>
+
+<body>
+    <div class="navigation">
+        <div class="user_info">
+            <img src="https://www.placements.codegnan.com/codegnan-logo/circle-logo.webp" alt="logo_image" />
+            <div class="title">
+                <h1>Tanuja Sundarapalli</h1>
+                <p>Web Developer | Codegnan</p>
+            </div>
+        </div>
+        <div class="nav_links">
+            <a href="">About Me</a>
+            <a href="">Acheivments</a>
+            <a href="">Education</a>
+            <a href="">Projects</a>
+            <a href="">Contact</a>
+        </div>
+    </div>
+    <div class="about-container">
+        <div class="about">
+            <h1>Hi, I'm <span style="color:green;">Tanuja Sundarapalli</span></h1>
+            <h2>I build simple and effective web Applications</h2>
+            <p>I am a passionate software engineer with experience in building web applications using modern
+                technologies.</p>
+            <div class="btn-group">
+                <button>
+                    <a href="">View Projects</a>
+                </button>
+                <button>
+                    <a href="">Download CV</a>
+                </button>
+            </div>
+        </div>
+        <img src="./circle-logo.webp" width="15%" alt="profile_pic">
+    </div>
+    <div class="Skills-container">
+         <h1> What I Do</h1>
+         <div class="Skills-container-parent">
+            <div class="skill">
+                <i class="fa-solid fa-code"></i>
+                <h2> Development</h2>
+                <p>Build responsive and dynamic web applications using the latest technologies.</p>
+            </div>
+            <div class="skill">
+                <i class="fa-solid fa-paint-brush"></i>
+                <h2>Web Design</h2>
+                <p>Design clean and modern websites that provide an excellent user experience.</p>
+            </div>
+            <div class="skill">
+                <i class="fa-solid fa-palette"></i>
+                <h2>UI/UX Design</h2>
+                <p>Design intuitive and user-friendly interfaces.</p>
+           </div>
+           <div class="skill">
+               <i class="fa-solid fa-chart-line"></i>
+               <h2>SEO & Analytics</h2>
+               <p>Optimize websites for search engines to improve visibility and drive traffic.</p>
+           </div>
+           <div class="skill">
+               <i class="fa-solid fa-rocket"></i>
+               <h2>Performance</h2>
+               <p>Ensure fast loading times and smooth user experiences.</p>
+            </div>
+            <div class="skill">
+                <i class="fa-solid fa-headset"></i>
+                <h2>Support</h2>
+                <p>Provide timely and effective support to users.</p>
+            </div>
+        </div>
+    </div>
+    </div>
+    <div class="Projects-container">
+        <h1>Projects</h1>
+        <div class="Project-parent">
+            <div class="card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.HJRUPUKe1MWT4aV31FJmQAHaEC?r=0&pid=Api&h=220&P=0" alt="portifolio_img">
+                <h3>Portfolio Project</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure
+                    nimi placeat laboriosam dignissimos consequuntur veritatis magni commodi neque non praesentium?</p>
+                    <a href="">View Project</a>
+                </div>
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAUXFBOb3b66UfF_t5WA-_9ezEim7ewwS59z-dJqEHqg&s=10" alt="registration_img">
+                <h3>Registration Project</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure
+                    nimi placeat laboriosam dignissimos consequuntur veritatis magni commodi neque non praesentium?</p>
+                    <a href="">View Project</a>
+                </div>
+
+                <div class="card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.HBlbtbfeBCfdw7ubVxjtHwHaNK?r=0&pid=Api&h=220&P=0" alt="calculator_img">
+                <h3>Calculator Project</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure
+                    nimi placeat laboriosam dignissimos consequuntur veritatis magni commodi neque non praesentium?</p>
+                    <a href="">View Project</a>
+                </div>
+
+        </div>
+    <div class="Educational-container">
+            <h1>Education</h1>
+            <table border="1px" style="border-collapse: collapse;">
+                <tr>
+                    <th>Qualification</th>
+                    <th>Institution</th>
+                    <th>Year</th>
+                    <th>Location</th>
+                </tr>
+                <tr>
+                    <td>Degree</td>
+                    <td>PBSCAS</td>
+                    <td>2026</td>
+                    <td>Vijayawada</td>
+                </tr>
+                <tr>
+                    <td>Intermediate</td>
+                    <td>Sarada Junior College</td>
+                    <td>2023</td>
+                    <td>Vijayawada</td>
+                </tr>
+            </table>
+        </div>
+    <div class="Achievements-Contact-container">
+        <div class="Achievements-containers">
+        <h1>Achievements</h1>
+        <ul>
+              <li><i class="fa-solid fa-circle-check"></i>Ploblem solving</li>
+               <li><i class="fa-solid fa-circle-check"></i>projects</li>
+                <li><i class="fa-solid fa-circle-check"></i>Learning</li>
+                <li><i class="fa-solid fa-circle-check"></i>Fundementals</li>
+        </ul>
+       </div>
+
+    <div class="Contact-container">
+            <h1>Contact</h1>
+            <div>
+                <i class="fa-solid fa-envelope"></i><a href="">tanu@gmail.com</a>
+            </div>
+            <div>
+                <i class="fa-brands fa-linkedin"></i>
+                <a href="">https://www.linkedin.com</a>
+            </div>
+            <div>
+                <i class="fa-brands fa-github"></i>
+                <a href="">https://github.com</a>
+            </div>
+            <div> Vijayawada,AP,India</div>
+    </div>
+
+        
+
+    
+ </div>
+
+</body>
+
+</html>
